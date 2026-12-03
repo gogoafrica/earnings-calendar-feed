@@ -892,6 +892,18 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:0fdd95df994dd789e24563cfdb702f76e8fbc3b9a2373990549cdbad550b0f54@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261210
+SUMMARY:[聯準會] FOMC 會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8445402ec56d34a529e02c8531313ac829cec94eeb15233b7251c0c8982716ea@earnin
  gs-calendar
 DTSTAMP:20261203T000000Z
@@ -939,6 +951,114 @@ DESCRIPTION:美國交易日期，時間依公司公告。資料來源：Bea
  vern / Nasdaq。
 URL:https://earnings.beavern.com/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d35c67a02983c294e14b925d7ce1061d77b1d945c3ecbee8e4c001a92c85a71f@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:[聯準會] FOMC 會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb91acf65a7dd51d72797d7052c2fdabd82a5c8e1b365637cd0debcf1096bfc1@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:[聯準會] FOMC 會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:68cf36ab8d5b8d174165ae912e7673b5f8e77275f89f033ebc39f6aa41734b94@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:[聯準會] FOMC 會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac621934b037db7814d72f28b22cf2c39bc6b93d38950dee6f5a279bc94766db@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:[聯準會] FOMC 會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cf0747d4904426e7f90d8efd9f99d5232a43bb6cc0195442df56608d22ab5266@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270729
+SUMMARY:[聯準會] FOMC 會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:803d18f6a47d983ed611d2409dd33366e6ccfd93aed0ff2803ef709d32ff7f8c@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270916
+SUMMARY:[聯準會] FOMC 會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82299a2d19cd6517a4e4e936115ea03432520e16646906dc9bd89cf34132cfcc@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:[聯準會] FOMC 貨幣政策策略會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dabc6e5436114a51e8b847eabad10a72ab1d5e98b97a858ec2861832ed69a423@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271118
+SUMMARY:[聯準會] FOMC 會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd98c48264a6aadd7abb623bd4dacec7c796b6cd324f6a2125e9fe1b2cdd1865@earnin
+ gs-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280127
+SUMMARY:[聯準會] FOMC 會議
+DESCRIPTION:日期依聯準會公布的美國會議日程列為全天事件
+ ，會期以官方最新公告為準。
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
